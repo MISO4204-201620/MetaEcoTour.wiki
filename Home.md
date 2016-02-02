@@ -1,6 +1,15 @@
 # MetaEcoTour By Los Aprendices
  **Metodología: Scrum**
 
+MetaEcoTour es una familia de Marketplaces que venden planes turísticos de tipo ecológico. La familia de productos que se ofrece tienen en común ciertas características como la posibilidad de permitir a empresas de ecoturismo registrar y manejar los servicios que ofrece, así como también permitir a clientes consultar y comprar servicios. También es una característica clave de todos nuestros productos que los usuarios puedan calificar, comentar y hacer preguntas sobre cada uno de los servicios que ofrecen las empresas de ecoturismo. Por último es importante resaltar que los productos MetaEcoTour se componen de un back-end y un front-end que puede ser web o móvil. 
+
+Las características variables en la familia de productos de MetaEcoTour son la generación de reportes, un canal de mensajería entre los diferentes usuarios de la aplicación y la integración con redes sociales. Como requerimientos adicionales se proponen los siguientes elementos variables:
+
+* Agregar una opción en el market place que permita a los usuarios que compraron un plan turístico, la posibilidad de agregar una reseña acompañada de fotos, con la cual compartan su experiencia vivida. La propuesta pretende fidelizar a los usuarios y hacerlos parte del market place al cual acceden, de tal manera que aportan al sitio y lo tienen más actualizado.
+* Agregar una opción al confirmar la compra de un plan turístico, que ofrezca la posibilidad de comprar diferentes productos relacionados con el plan seleccionados. Se pretende ofrecer productos como: elementos para deportes extremos, vestuario especializado para diferentes climas, carpas, sleeping, repelentes, etc. 
+
+
+
 ## Integrantes:
 
 
