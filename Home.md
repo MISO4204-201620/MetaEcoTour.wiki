@@ -72,3 +72,6 @@ Responsabilidades
 
 1. Velar por la máxima reutilización de artefactos de la línea
 1. Identificar problemas con la reutilización de los artefactos
+
+## Cronograma
+![Cronograma](https://s3.amazonaws.com/fabricas-2016-10/Cronograma.png)
