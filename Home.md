@@ -76,10 +76,13 @@ Responsabilidades
 # Cronograma
 ![Cronograma](https://s3.amazonaws.com/fabricas-2016-10/Cronograma.png)
 
-# Diagramas
-## Diagrama de clases
-![Diagrama de clases](https://s3.amazonaws.com/fabricas-2016-10/D.+Clases+V2.png)
-## Diagrama de casos de uso
-![Diagrama de casos de uso](https://s3.amazonaws.com/fabricas-2016-10/Diagrama+de+Casos+de+uso.png)
-### 
-[Presentación de propuestas a nuevos requerimientos (link)](https://drive.google.com/open?id=1xjLSpcfofMsy9Ag84JELXgyb_60T_JT4MyqryxwkB5Y)
+# Entregables
+## Diagramas
+
+> [Diagrama de clases](https://s3.amazonaws.com/fabricas-2016-10/D.+Clases+V2.png)
+
+> [Diagrama de casos de uso](https://s3.amazonaws.com/fabricas-2016-10/Diagrama+de+Casos+de+uso.png)
+
+## Presentaciones
+
+> [Presentación de propuestas a nuevos requerimientos (link)](https://drive.google.com/open?id=1xjLSpcfofMsy9Ag84JELXgyb_60T_JT4MyqryxwkB5Y)
