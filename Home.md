@@ -85,7 +85,10 @@ Responsabilidades
 
 > [Diagrama de componentes](https://s3.amazonaws.com/fabricas-2016-10/D.+Componentes+V2.png)
 
+> [Interfaces Java (contratos)](https://github.com/MISO4204-201620/MetaEcoTour/tree/master/app/co/edu/uniandes/IMPlace)
+
 > [Diagrama de despliegue](https://s3.amazonaws.com/fabricas-2016-10/Diagrama+Despliegue.png)
+
 
 
 ## Presentaciones
