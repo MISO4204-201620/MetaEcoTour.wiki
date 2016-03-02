@@ -89,7 +89,7 @@ Responsabilidades
 
 > [Diagrama de despliegue](https://s3.amazonaws.com/fabricas-2016-10/Diagrama+Despliegue.png)
 
-> [Árbol de variabilidad](https://drive.google.com/open?id=0B7vSZzlzc-TId2ZvcVJkWkxvMDA)
+> [Árbol de variabilidad](https://drive.google.com/file/d/0B7vSZzlzc-TId2ZvcVJkWkxvMDA/view?usp=sharing)
 
 ## Presentaciones
 
