@@ -79,9 +79,9 @@ Responsabilidades
 # Entregables
 ## Diagramas
 
-> [Diagrama de clases](https://s3.amazonaws.com/fabricas-2016-10/D.+Clases+V3.png)
+> [Diagrama de clases](https://s3.amazonaws.com/fabricas/diagramas/diagramadeclases.png)
 
-> [Diagrama de casos de uso](https://s3.amazonaws.com/fabricas-2016-10/Diagrama+de+Casos+de+uso-2.png)
+> [Diagrama de casos de uso](https://s3.amazonaws.com/fabricas/diagramas/casosdeusos.png)
 
 > [Diagrama de componentes](https://s3.amazonaws.com/fabricas-2016-10/D.+Componentes+V2.png)
 
